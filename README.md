@@ -6,7 +6,8 @@ Aplicativo desenvolvido em Flutter como parte do desafio acadêmico **ExploraAPI
 
 ## 👥 Integrantes
 
-* [Inserir nomes completos dos integrantes]
+* Gustavo Lopes Daitx
+* Eduri Vinícius de Mores Gonçalves
 
 ---
 
